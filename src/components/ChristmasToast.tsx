@@ -82,10 +82,12 @@ const ChristmasToast = () => {
                   Christmas Family Feast is on!
                 </span>
                 <span
-                  className="hidden sm:flex items-center gap-1 text-xs md:text-sm mt-0.5"
+                  className="flex items-center gap-1 text-xs md:text-sm mt-0.5"
                   style={{ color: darkMode ? "#9ca3af" : "#555" }}>
-                  Scroll down for our platters
-                  <ArrowDown className="w-3.5 h-3.5" />
+                  <span className="truncate">
+                    Scroll down for our platters
+                  </span>
+                  <ArrowDown className="w-3.5 h-3.5 shrink-0" />
                 </span>
               </span>
             </button>

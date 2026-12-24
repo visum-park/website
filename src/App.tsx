@@ -1,6 +1,7 @@
 import { Moon, Sun } from "lucide-react";
 import { motion } from "motion/react";
 import AboutAnimatedSmooth from "./components/about";
+import ChristmasFeast from "./components/ChristmasFeast";
 import Facilities from "./components/facilities";
 import Hero from "./components/hero";
 import { useLocalStorageState } from "./hooks/useLocalStorageState";
@@ -47,6 +48,7 @@ export default function App() {
 
         {/* Hero Section */}
         <Hero />
+        <ChristmasFeast />
         <AboutAnimatedSmooth />
         <Facilities />
 

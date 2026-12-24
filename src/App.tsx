@@ -2,6 +2,7 @@ import { Moon, Sun } from "lucide-react";
 import { motion } from "motion/react";
 import AboutAnimatedSmooth from "./components/about";
 import ChristmasFeast from "./components/ChristmasFeast";
+import ChristmasToast from "./components/ChristmasToast";
 import Facilities from "./components/facilities";
 import Hero from "./components/hero";
 import { useLocalStorageState } from "./hooks/useLocalStorageState";
@@ -24,6 +25,7 @@ export default function App() {
         className="min-h-screen"
         style={{ backgroundColor: darkMode ? "#0f1419" : "#ffffff" }}>
         <Navbar />
+        <ChristmasToast />
         {/* Dark Mode Toggle Button */}
         <motion.button
           initial={{ opacity: 0, scale: 0 }}
